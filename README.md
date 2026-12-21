@@ -1,6 +1,6 @@
 <div align="center">
 
-# Mingi Chae
+# Minki Chae
 
 **채민기 · Hanbat National University**
 
